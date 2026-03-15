@@ -1,0 +1,3 @@
+# Force PDF to download instead of open in browser (Netlify)
+/Resume.pdf
+  Content-Disposition: attachment; filename="Resume.pdf"
